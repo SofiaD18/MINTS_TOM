@@ -1,0 +1,32 @@
+{% extends "tom_common/base.html" %}
+
+{% block title %}
+Create Cadence
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>Create TDE Cadence</h1>
+
+    <p>
+        Configure how frequently this TDE should be observed
+        as its light curve evolves.
+    </p>
+
+    <form method="post">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="btn btn-primary">
+            Create Cadence
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

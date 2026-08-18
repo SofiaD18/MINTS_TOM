@@ -1,0 +1,11 @@
+{% extends 'tom_common/base.html' %}
+{% block content %}
+<p>
+This is a very cool website!
+</p>
+<ul>
+  {% for target in targets %}
+  <li>{{ target.name }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}

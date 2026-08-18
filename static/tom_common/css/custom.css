@@ -1,0 +1,26 @@
+/*!
+ * Adapted from Bootstrap v4.6.2 (https://getbootstrap.com/)
+ * Gives example for custom css.
+ * Remove comment to implement.
+ */
+
+/*These are possible color variables to set themes for your TOM*/
+:root {
+    --primary: #4aa3df;
+    --secondary: #a6e6f7;
+    --success: #28a745;
+    --info: #17a2b8;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --theme_primary: #4aa3df;
+    --theme_text_primary: #031f24;
+    --theme_accent1: #a6e6f7;
+    --theme_accent2: rgba(0, 0, 0, .03);
+    --theme_accent3: #5fa2ed;
+    --theme_link_text: #031f24;
+    --theme_link_hover: #4aa7bd;
+    --theme_link_active: #3c95ab;
+}
+
